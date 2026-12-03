@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer subtle compass ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeAlpha="0.35"
+        android:pathData="M54,20 A34,34 0 1,1 53.99,20 Z" />
+    <!-- Stylized wallet / travel route badge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M33,40 C33,35.58 36.58,32 41,32 L67,32 C71.42,32 75,35.58 75,40 L75,68 C75,72.42 71.42,76 67,76 L41,76 C36.58,76 33,72.42 33,68 Z" />
+    <!-- Indigo inner route / ledger accent -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M42,46 L60,46 L60,51 L42,51 Z M42,57 L55,57 L55,62 L42,62 Z" />
+    <!-- Teal flight / compass arrow -->
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M62,56 L70,48 L67,64 L64,59 Z" />
+</vector>
